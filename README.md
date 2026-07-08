@@ -1,16 +1,19 @@
-## Hi there 👋
+# Setup-carlos
+
+Open-source contributor. Building tools and sharing what I learn.
+
+## Contact
+
+- Email: [gxiolong@gmail.com](mailto:gxiolong@gmail.com)
+- GitHub: [@Setup-carlos](https://github.com/Setup-carlos)
+
+## Principles
+
+- Small, focused repositories
+- Clear documentation
+- Conventional Commits
+- SemVer releases
 
 <!--
-**Setup-carlos/Setup-carlos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**Setup-carlos/Setup-carlos** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
 -->
