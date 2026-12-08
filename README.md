@@ -25,26 +25,103 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 [架构蓝图与参考拓扑 / Architecture blueprint](architecture/README.md)
 
-## 03 // Technology & Design Arsenal · 技术装备库
+## 03 // Zootopia Tech Arsenal · 八大架构区域与动物城技术装备库
 
-技术范围为实践与学习方向，不代表已精通全部技术。
+以下为学习与实践方向，不代表已经精通全部技术。每个区域配有独立的原创主题矢量插画。
 
-| District | Technology focus |
-| --- | --- |
-| 中央商务区 | Java · Python · Spring Boot · FastAPI · DDD |
-| 撒哈拉广场 | SQL · Airflow · Spark · Flink · Kafka |
-| 热带雨林 | Oracle · PostgreSQL · MySQL · Redis · ClickHouse · MinIO |
-| 中央车站 | API Gateway · RPC · MQ · Consistency |
-| 冰川镇 | Linux · Docker · Kubernetes · Helm · Terraform |
-| ZPD | Git · GitLab CI/CD · GitHub Actions · Ansible · IAM |
-| AI 实验室 | LLM · RAG · MCP · Agent · Model Gateway |
-| 城市监控中心 | Prometheus · Grafana · OpenTelemetry · SRE |
+### 01. 中央商务区 · 企业与软件架构
+
+<img src="assets/zootopia/districts/01-central-business.svg" alt="Enterprise & Software Architecture" width="100%">
+
+**Enterprise & Software Architecture**
+
+`Java` · `Python` · `Spring Boot` · `FastAPI` · `DDD` · `UML` · `TOGAF` · `C4 Model`
+
+核心能力：业务建模、需求分析、领域划分、软件设计、架构治理。
+
+### 02. 撒哈拉广场 · 数据架构
+
+<img src="assets/zootopia/districts/02-sahara-square.svg" alt="Data Architecture" width="100%">
+
+**Data Architecture**
+
+`Airflow` · `Spark` · `Flink` · `Kafka` · `Hadoop` · `ETL` · `dbt` · `Data Governance`
+
+核心能力：数据建模、数据仓库、湖仓一体、批流处理、数据质量与治理。
+
+### 03. 热带雨林区 · 数据存储架构
+
+<img src="assets/zootopia/districts/03-rainforest.svg" alt="Database & Storage Architecture" width="100%">
+
+**Database & Storage Architecture**
+
+`Oracle` · `MySQL` · `PostgreSQL` · `Redis` · `ClickHouse` · `Elasticsearch` · `MinIO` · `Milvus`
+
+核心能力：事务、索引、一致性、存储引擎、分库分表、数据复制与容灾。
+
+### 04. 中央交通枢纽 · 分布式架构
+
+<img src="assets/zootopia/districts/04-central-station.svg" alt="Distributed Systems Architecture" width="100%">
+
+**Distributed Systems Architecture**
+
+`Spring Cloud` · `gRPC` · `Nginx` · `APISIX` · `RocketMQ` · `RabbitMQ` · `etcd` · `ZooKeeper`
+
+核心能力：微服务、服务治理、分布式事务、消息驱动、流量管理、一致性协议。
+
+### 05. 冰川镇 · 云原生与基础设施
+
+<img src="assets/zootopia/districts/05-tundratown.svg" alt="Cloud Native & Infrastructure Architecture" width="100%">
+
+**Cloud Native & Infrastructure Architecture**
+
+`Linux` · `Docker` · `Kubernetes` · `Helm` · `Terraform` · `Ansible` · `Istio` · `Argo CD`
+
+核心能力：容器编排、资源调度、基础设施即代码、弹性伸缩与高可用部署。
+
+### 06. ZPD 警察局 · DevSecOps 与安全架构
+
+<img src="assets/zootopia/districts/06-zpd.svg" alt="DevSecOps & Security Architecture" width="100%">
+
+**DevSecOps & Security Architecture**
+
+`Git` · `GitLab` · `GitHub Actions` · `Jenkins` · `Vault` · `Trivy` · `SonarQube` · `Keycloak`
+
+核心能力：持续集成、持续交付、身份认证、权限控制、安全扫描、供应链安全。
+
+### 07. 尼克实验室 · AI 架构
+
+<img src="assets/zootopia/districts/07-fox-ai-lab.svg" alt="Artificial Intelligence Architecture" width="100%">
+
+**Artificial Intelligence Architecture**
+
+`OpenAI` · `Claude` · `Gemini` · `LLM` · `RAG` · `MCP` · `Agent` · `New API` · `vLLM` · `SGLang`
+
+核心能力：模型服务、推理架构、AI 网关、智能体、向量检索、AI 安全与评估。
+
+### 08. 城市监控中心 · 可靠性架构
+
+<img src="assets/zootopia/districts/08-city-control.svg" alt="Reliability & Performance Architecture" width="100%">
+
+**Reliability & Performance Architecture**
+
+`Prometheus` · `Grafana` · `OpenTelemetry` · `Loki` · `Jaeger` · `k6` · `Chaos Mesh` · `SRE`
+
+核心能力：性能测试、可观测性、容量规划、故障隔离、混沌工程与容灾恢复。
 
 <div align="center"><img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,maven,bash,postgres,mysql,redis,kafka,linux,docker,kubernetes,ansible,nginx,git,github,gitlab,prometheus,grafana&amp;perline=10" alt="Technology icons" width="85%"></div>
 
-<img src="assets/zootopia/design-arsenal.svg" alt="Architect design methods" width="100%">
+### Legendary Architect Arsenal · 专家级架构设计武器库
+
+<img src="assets/zootopia/design-arsenal.svg" alt="18 bilingual architecture design method cards: C4, DDD, ADR, UML, arc42, TOGAF, STRIDE, SRE, ATAM, EDA, IaC, FinOps, CQRS, Saga, Hexagonal, CAP/PACELC, SLO, RFC" width="100%">
+
+[18 项设计方法与实践目标](architecture/design-methods.md)
 
 ## 04 // Architecture Blueprint · 架构设计与决策
+
+<img src="assets/zootopia/architecture-blueprint.svg" alt="Bilingual layered architecture blueprint from business access to domain services, middleware, data storage, infrastructure and cross-cutting governance" width="100%">
+
+参考逻辑分层图，用于展示架构能力；不表示所有业务请求都必须通过中间件。实际系统依赖、数据流和信任边界见下方设计文档。
 
 [Reference architecture](architecture/README.md) · [ADR template](architecture/adr/0000-template.md) · [Technology radar](architecture/technology-radar.md)
 
