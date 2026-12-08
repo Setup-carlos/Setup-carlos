@@ -1,0 +1,45 @@
+name: 3D Contribution City
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-3d.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d-main
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Build 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Validate and publish selected SVG
+        shell: bash
+        run: |
+          set -euo pipefail
+          source_file=profile-3d-contrib/profile-night-rainbow.svg
+          test -s "$source_file"
+          python3 -c 'import sys,xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag == "{http://www.w3.org/2000/svg}svg"' "$source_file"
+          cp "$source_file" assets/zootopia/contribution-city.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/zootopia/contribution-city.svg
+          if git diff --cached --quiet; then
+            echo 'No changes to publish.'
+          else
+            git commit -m 'chore(profile): refresh 3D contribution city'
+            git push origin HEAD:main
+          fi
