@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 324" width="640" height="324" role="img" aria-labelledby="title desc">
+  <title id="title">Technology radar / 技术雷达</title>
+  <desc id="desc">ADOPT 根据证据采用，TRIAL 受控试点，ASSESS 调研对比，HOLD 记录原因并暂缓。具体技术待评估。</desc>
+  <rect width="640" height="324" rx="18" fill="#101e2f"/>
+  <text x="28" y="45" fill="#eef6ff" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Technology radar / 技术雷达</text>
+  <g transform="translate(146 180)" stroke-width="1.5">
+    <circle r="111" fill="#243044" stroke="#61738a"/>
+    <circle r="84" fill="#263c55" stroke="#80b6ef"/>
+    <circle r="57" fill="#304a50" stroke="#fed48b"/>
+    <circle r="30" fill="#1b6059" stroke="#79efd4"/>
+    <path d="M-116 0h232M0-116v232" fill="none" stroke="#b9e3eb" opacity=".26"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="23" font-weight="700">
+    <text x="291" y="99" fill="#79efd4">ADOPT</text>
+    <text x="291" y="145" fill="#fed48b">TRIAL</text>
+    <text x="291" y="191" fill="#a6cdff">ASSESS</text>
+    <text x="291" y="237" fill="#c1cde0">HOLD</text>
+  </g>
+  <g fill="#eef6ff" font-family="system-ui, sans-serif" font-size="22">
+    <text x="401" y="99">根据证据采用</text>
+    <text x="401" y="145">受控试点，准备回滚</text>
+    <text x="401" y="191">调研、对比与原型验证</text>
+    <text x="401" y="237">记录原因，暂缓采用</text>
+  </g>
+  <text x="291" y="285" fill="#c1cde0" font-family="system-ui, sans-serif" font-size="21">具体技术待基于项目证据评估</text>
+</svg>

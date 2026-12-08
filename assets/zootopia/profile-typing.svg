@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 60" width="600" height="60" role="img" aria-labelledby="title">
+  <title id="title">Build reliable data systems.</title>
+  <style>
+    .message { animation: type 2.1s steps(28, end) both; }
+    @keyframes type {
+      from { clip-path: inset(0 100% 0 0); }
+      to { clip-path: inset(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .message { animation: none; }
+    }
+  </style>
+  <rect width="600" height="60" rx="12" fill="#101e2f"/>
+  <path d="m21 24 7 6-7 6m12 0h10" fill="none" stroke="#64e7cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="message" x="57" y="38" fill="#def7f4" font-family="Consolas, monospace" font-size="24">Build reliable data systems.</text>
+</svg>
