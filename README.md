@@ -21,7 +21,7 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 ## 02 // Zootopia Architecture Map · 动物城架构地图
 
-<img src="assets/zootopia/city-map.svg" alt="Eight architecture capability districts" width="100%">
+<img src="assets/zootopia/architecture-city-v7.svg" alt="Eight architecture capability districts" width="100%">
 
 [架构蓝图与参考拓扑 / Architecture blueprint](architecture/README.md)
 
@@ -89,7 +89,9 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 [Public repositories](https://github.com/Setup-carlos?tab=repositories) · [GitHub contribution calendar](https://github.com/Setup-carlos)
 
-贡献记录以 GitHub 原生数据为准。3D 贡献图与角色动画暂未集成。
+<img src="assets/zootopia/contribution-city.svg" alt="3D contribution city — GitHub data or pending refresh" width="100%">
+
+3D 贡献图使用 GitHub 贡献数据；首次成功生成前显示待刷新状态。上方城市架构地图的光效是概念动画，并非真实监控数据。
 
 <div align="center">
 <img src="assets/zootopia/footer.svg" alt="Try everything — Think like an architect, build like an engineer" width="100%">
