@@ -2,6 +2,20 @@
 
 Personal rubric; not an enterprise job title.
 
+## 成长目标 / Architecture Goal
+
+从数据工程出发，逐步承担系统级设计、跨系统权衡和架构治理，目标是成为专家级系统架构设计师。
+
+以一条数据交付链路为练习起点，每次设计至少留下三份可复核的证据。
+
+| 产物 | 验收依据 |
+| --- | --- |
+| [系统图](README.md) | 画清业务边界、依赖、数据流和故障影响范围。 |
+| [架构决策记录](adr/0000-template.md) | 记录约束、候选方案、选择原因和需要重新评估的条件。 |
+| 验证记录 | 声明验收口径，记录幂等重跑、补数或失败恢复的实际结果；需要时补充性能与成本数据。 |
+
+## 能力与证据 / Capability Evidence
+
 | Dimension | Evidence |
 | --- | --- |
 | Business insight | Requirements, constraints, domain model |
