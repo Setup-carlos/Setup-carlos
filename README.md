@@ -2,15 +2,11 @@
 
 ![Build reliable data systems.](assets/zootopia/profile-typing.svg)
 
-**7 年数据开发 · SQL、ETL/ELT 与数据建模**
+**数据开发 · 数据建模 · 架构设计 · 云部署**
 
-**我的目标是成为专家级系统架构设计师。** 我从数据系统出发，练习划定系统边界、比较方案，并用测试验证架构取舍。
+从数据系统出发，练习划定系统边界、比较方案，并用测试验证架构取舍。
 
 [工程作品](#engineering) · [动物城地图](#districts) · [技术装备库](#technology-arsenal) · [成长记录](#growth)
-
-<img src="assets/zootopia/cinematic/hero-architect.webp" alt="兔与狐狸工程师在蓝调屋顶共同查看城市架构模型" width="100%">
-
-<a name="engineering"></a>
 
 ## 工程作品 / Engineering
 
@@ -244,4 +240,4 @@
 
 ![晨光下，两位动物工程师沿高架步道走向城市](assets/zootopia/cinematic/footer.webp)
 
-[素材来源与说明](assets/zootopia/README.md)
+[素材来源与说明](assets/zootopia/README.md#cinematic-artwork)

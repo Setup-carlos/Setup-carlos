@@ -6,9 +6,10 @@ Earlier profile revisions referenced [Readme Typing SVG](https://github.com/Denv
 
 ## Cinematic artwork
 
-The WebP illustrations in `cinematic/` were generated for this profile with OpenAI ImageGen. They depict an original animal technology city. The panoramic banners and footer are 1,440 pixels wide, and the district and section illustrations are 881 pixels wide.
+The WebP illustrations in `cinematic/` were made for this profile with OpenAI ImageGen. The current banner adapts a licensed background illustration. The panoramic banners and footer are 1,440 pixels wide, and the district and section illustrations are 881 pixels wide.
 
-- `hero-architect.webp` brings the two engineers into the foreground as they review a city model. `hero.webp` is the original blue-hour view. `footer.webp` shows the same city at sunrise.
+- [`hero-canal.webp`](cinematic/hero-canal.webp) is the current banner. The canal setting was adapted from [CortexZone's futuristic city illustration](https://pixabay.com/illustrations/futuristic-city-river-urban-9300921/) under the [Pixabay Content License](https://pixabay.com/service/license-summary/). The roof scene and original animal engineers come from this project. The composite reinterprets the canal from the rooftop and reflects its layout on the scale model.
+- `hero-architect-v2.webp`, `hero-architect.webp`, and `hero.webp` are earlier rooftop views. `footer.webp` shows the city at sunrise.
 - The eight numbered images depict the eight architecture districts in README order.
 - `panorama.webp`, `design-studio.webp`, `growth.webp`, and `workshop.webp` illustrate the architecture, design methods, growth roadmap, and technology arsenal.
 - The reference topology is in the [architecture documentation](../../architecture/README.md). The [profile workflow](../../.github/workflows/profile-3d.yml) generates [`contribution-city.svg`](contribution-city.svg) from GitHub contribution data.
