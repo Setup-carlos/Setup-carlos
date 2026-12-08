@@ -91,7 +91,7 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 <img src="assets/zootopia/contribution-city.svg" alt="3D contribution city — GitHub data or pending refresh" width="100%">
 
-3D 贡献图使用 GitHub 贡献数据；首次成功生成前显示待刷新状态。上方城市架构地图的光效是概念动画，并非真实监控数据。
+3D 贡献图由 [GitHub Actions](https://github.com/Setup-carlos/Setup-carlos/actions/workflows/profile-3d.yml) 根据 GitHub 贡献数据生成。建筑高度和颜色反映贡献记录；并非生产系统监控指标。上方城市架构地图的光效为概念动画。
 
 <div align="center">
 <img src="assets/zootopia/footer.svg" alt="Try everything — Think like an architect, build like an engineer" width="100%">
