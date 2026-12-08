@@ -1,19 +1,7 @@
-# Setup-carlos
+# 开源项目 · Open Source
 
-Open-source contributor. Building tools and sharing what I learn.
+### 📦 [hello-open-source](https://github.com/Setup-carlos/hello-open-source)
 
-## Contact
+一个最小的开源仓库示例，演示 Conventional Commits、GPG 签名提交、持续集成和自动发布。
 
-- Email: [gxiolong@gmail.com](mailto:gxiolong@gmail.com)
-- GitHub: [@Setup-carlos](https://github.com/Setup-carlos)
-
-## Principles
-
-- Small, focused repositories
-- Clear documentation
-- Conventional Commits
-- SemVer releases
-
-<!--
-**Setup-carlos/Setup-carlos** is a ✨ _special_ ✨ repository because its `README.md` appears on your GitHub profile.
--->
+[项目文档](https://github.com/Setup-carlos/hello-open-source#readme) · [版本发布](https://github.com/Setup-carlos/hello-open-source/releases) · [MIT 许可证](https://github.com/Setup-carlos/hello-open-source/blob/HEAD/LICENSE)
