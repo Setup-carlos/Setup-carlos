@@ -2,6 +2,8 @@ name: 3D Contribution City
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * *'
   push:
     branches: [main]
     paths:
@@ -16,8 +18,11 @@ concurrency:
 
 jobs:
   generate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
+    env:
+      HAS_METRICS_TOKEN: ${{ secrets.METRICS_TOKEN != '' }}
     steps:
       - name: Checkout
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -26,20 +31,48 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Validate and publish selected SVG
+      - name: Build GitHub Metrics
+        id: metrics
+        if: env.HAS_METRICS_TOKEN == 'true'
+        continue-on-error: true
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: ${{ github.repository_owner }}
+          base: header, repositories
+          repositories_affiliations: owner
+          filename: github-metrics.svg
+          output_action: none
+      - name: Validate and publish dashboard SVGs
         shell: bash
+        env:
+          METRICS_OUTCOME: ${{ steps.metrics.outcome }}
         run: |
           set -euo pipefail
+          validate_svg() {
+            test -s "$1" &&
+              python3 -c 'import sys,xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag == "{http://www.w3.org/2000/svg}svg"' "$1"
+          }
+
           source_file=profile-3d-contrib/profile-night-rainbow.svg
-          test -s "$source_file"
-          python3 -c 'import sys,xml.etree.ElementTree as ET; assert ET.parse(sys.argv[1]).getroot().tag == "{http://www.w3.org/2000/svg}svg"' "$source_file"
+          validate_svg "$source_file"
           cp "$source_file" assets/zootopia/contribution-city.svg
+          git add -- assets/zootopia/contribution-city.svg
+          if [[ "$METRICS_OUTCOME" == success ]]; then
+            metrics_file=/metrics_renders/github-metrics.svg
+            if validate_svg "$metrics_file"; then
+              cp "$metrics_file" assets/zootopia/github-metrics.svg
+              git add -- assets/zootopia/github-metrics.svg
+            else
+              echo "::warning::Metrics output is missing or invalid. Keeping the previous image."
+            fi
+          fi
+
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/zootopia/contribution-city.svg
           if git diff --cached --quiet; then
             echo 'No changes to publish.'
           else
-            git commit -m 'chore(profile): refresh 3D contribution city'
+            git commit -m 'chore(profile): refresh GitHub activity graphics'
             git push origin HEAD:main
           fi
