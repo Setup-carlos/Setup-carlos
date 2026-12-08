@@ -27,11 +27,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 ## 03 // Zootopia Tech Arsenal · 八大架构区域与动物城技术装备库
 
-以下为学习与实践方向，不代表已经精通全部技术。每个区域配有独立的原创主题矢量插画。
+将动物城划分为八个架构领域，每个区域包含独立主题插画、技术装备与核心能力说明。以下为学习与实践方向，不代表已经精通全部技术。点击每张卡下方的文本版可查看和复制技术清单。
 
-### 01. 中央商务区 · 企业与软件架构
+<img src="assets/zootopia/district-cards/01-central-business.svg" alt="01. 中央商务区 · 企业与软件架构 · Enterprise &amp; Software Architecture · Java, Python, Spring Boot, FastAPI, DDD, UML, TOGAF, C4 Model · 业务建模、需求分析、领域划分、软件设计、架构治理。" width="100%">
 
-<img src="assets/zootopia/districts/01-central-business.svg" alt="Enterprise & Software Architecture" width="100%">
+<details>
+<summary>01. 中央商务区 · 企业与软件架构 · 技术清单与能力说明（文本版）</summary>
 
 **Enterprise & Software Architecture**
 
@@ -39,9 +40,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：业务建模、需求分析、领域划分、软件设计、架构治理。
 
-### 02. 撒哈拉广场 · 数据架构
+</details>
 
-<img src="assets/zootopia/districts/02-sahara-square.svg" alt="Data Architecture" width="100%">
+<img src="assets/zootopia/district-cards/02-sahara-square.svg" alt="02. 撒哈拉广场 · 数据架构 · Data Architecture · Airflow, Spark, Flink, Kafka, Hadoop, ETL, dbt, Data Governance · 数据建模、数据仓库、湖仓一体、批流处理、数据质量与治理。" width="100%">
+
+<details>
+<summary>02. 撒哈拉广场 · 数据架构 · 技术清单与能力说明（文本版）</summary>
 
 **Data Architecture**
 
@@ -49,9 +53,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：数据建模、数据仓库、湖仓一体、批流处理、数据质量与治理。
 
-### 03. 热带雨林区 · 数据存储架构
+</details>
 
-<img src="assets/zootopia/districts/03-rainforest.svg" alt="Database & Storage Architecture" width="100%">
+<img src="assets/zootopia/district-cards/03-rainforest.svg" alt="03. 热带雨林区 · 数据存储架构 · Database &amp; Storage Architecture · Oracle, MySQL, PostgreSQL, Redis, ClickHouse, Elasticsearch, MinIO, Milvus · 事务、索引、一致性、存储引擎、分库分表、数据复制与容灾。" width="100%">
+
+<details>
+<summary>03. 热带雨林区 · 数据存储架构 · 技术清单与能力说明（文本版）</summary>
 
 **Database & Storage Architecture**
 
@@ -59,9 +66,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：事务、索引、一致性、存储引擎、分库分表、数据复制与容灾。
 
-### 04. 中央交通枢纽 · 分布式架构
+</details>
 
-<img src="assets/zootopia/districts/04-central-station.svg" alt="Distributed Systems Architecture" width="100%">
+<img src="assets/zootopia/district-cards/04-central-station.svg" alt="04. 中央交通枢纽 · 分布式架构 · Distributed Systems Architecture · Spring Cloud, gRPC, Nginx, APISIX, RocketMQ, RabbitMQ, etcd, ZooKeeper · 微服务、服务治理、分布式事务、消息驱动、流量管理、一致性协议。" width="100%">
+
+<details>
+<summary>04. 中央交通枢纽 · 分布式架构 · 技术清单与能力说明（文本版）</summary>
 
 **Distributed Systems Architecture**
 
@@ -69,9 +79,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：微服务、服务治理、分布式事务、消息驱动、流量管理、一致性协议。
 
-### 05. 冰川镇 · 云原生与基础设施
+</details>
 
-<img src="assets/zootopia/districts/05-tundratown.svg" alt="Cloud Native & Infrastructure Architecture" width="100%">
+<img src="assets/zootopia/district-cards/05-tundratown.svg" alt="05. 冰川镇 · 云原生与基础设施 · Cloud Native &amp; Infrastructure Architecture · Linux, Docker, Kubernetes, Helm, Terraform, Ansible, Istio, Argo CD · 容器编排、资源调度、基础设施即代码、弹性伸缩与高可用部署。" width="100%">
+
+<details>
+<summary>05. 冰川镇 · 云原生与基础设施 · 技术清单与能力说明（文本版）</summary>
 
 **Cloud Native & Infrastructure Architecture**
 
@@ -79,9 +92,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：容器编排、资源调度、基础设施即代码、弹性伸缩与高可用部署。
 
-### 06. ZPD 警察局 · DevSecOps 与安全架构
+</details>
 
-<img src="assets/zootopia/districts/06-zpd.svg" alt="DevSecOps & Security Architecture" width="100%">
+<img src="assets/zootopia/district-cards/06-zpd.svg" alt="06. ZPD 警察局 · DevSecOps 与安全架构 · DevSecOps &amp; Security Architecture · Git, GitLab, GitHub Actions, Jenkins, Vault, Trivy, SonarQube, Keycloak · 持续集成、持续交付、身份认证、权限控制、安全扫描、供应链安全。" width="100%">
+
+<details>
+<summary>06. ZPD 警察局 · DevSecOps 与安全架构 · 技术清单与能力说明（文本版）</summary>
 
 **DevSecOps & Security Architecture**
 
@@ -89,9 +105,12 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：持续集成、持续交付、身份认证、权限控制、安全扫描、供应链安全。
 
-### 07. 尼克实验室 · AI 架构
+</details>
 
-<img src="assets/zootopia/districts/07-fox-ai-lab.svg" alt="Artificial Intelligence Architecture" width="100%">
+<img src="assets/zootopia/district-cards/07-fox-ai-lab.svg" alt="07. 尼克实验室 · AI 架构 · Artificial Intelligence Architecture · OpenAI, Claude, Gemini, LLM, RAG, MCP, Agent, New API, vLLM, SGLang · 模型服务、推理架构、AI 网关、智能体、向量检索、AI 安全与评估。" width="100%">
+
+<details>
+<summary>07. 尼克实验室 · AI 架构 · 技术清单与能力说明（文本版）</summary>
 
 **Artificial Intelligence Architecture**
 
@@ -99,15 +118,20 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 核心能力：模型服务、推理架构、AI 网关、智能体、向量检索、AI 安全与评估。
 
-### 08. 城市监控中心 · 可靠性架构
+</details>
 
-<img src="assets/zootopia/districts/08-city-control.svg" alt="Reliability & Performance Architecture" width="100%">
+<img src="assets/zootopia/district-cards/08-city-control.svg" alt="08. 城市监控中心 · 可靠性架构 · Reliability &amp; Performance Architecture · Prometheus, Grafana, OpenTelemetry, Loki, Jaeger, k6, Chaos Mesh, SRE · 性能测试、可观测性、容量规划、故障隔离、混沌工程与容灾恢复。" width="100%">
+
+<details>
+<summary>08. 城市监控中心 · 可靠性架构 · 技术清单与能力说明（文本版）</summary>
 
 **Reliability & Performance Architecture**
 
 `Prometheus` · `Grafana` · `OpenTelemetry` · `Loki` · `Jaeger` · `k6` · `Chaos Mesh` · `SRE`
 
 核心能力：性能测试、可观测性、容量规划、故障隔离、混沌工程与容灾恢复。
+
+</details>
 
 <div align="center"><img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,maven,bash,postgres,mysql,redis,kafka,linux,docker,kubernetes,ansible,nginx,git,github,gitlab,prometheus,grafana&amp;perline=10" alt="Technology icons" width="85%"></div>
 
@@ -158,7 +182,11 @@ From Java and data engineering toward principal-level system architecture. 当�
 
 ## 07 // Architect Growth System · 成长路线
 
+<img src="assets/zootopia/architect-growth-roadmap.svg" alt="六级架构师成长路线：开发工程师、高级工程师、系统设计师、解决方案架构师、系统架构师、专家级架构师" width="100%">
+
 `Developer` → `Senior Engineer` → `System Designer` → `Solution Architect` → `System Architect` → `Principal Architect`
+
+成长等级为个人学习目标，不代表当前职级；每一次进阶均需要可验证的工程成果。
 
 [Evidence-based growth criteria / 能力评价标准](architecture/growth.md)
 
